@@ -1,0 +1,9 @@
+**/**
+!src/**/*.gs
+!src/appsscript.json
+.git/**
+node_modules/**
+tests/**
+.env*
+README.md
+.github/**
